@@ -1,0 +1,12 @@
+BasisWatch · rapport du 2026-11-25 12:03:11
+Description : 1 snapshots, mode fixe, 1 escalade(s), 1 décision(s) humaine(s), 0 désaccord(s) agent/règles, coût 0,0010 $.
+======================================================================
+
+[SPY] SYNTH-09_SPY
+  Étiquette agent : CANDIDAT | règles : CANDIDAT | accord : oui
+  Escalade : oui | origine : humain | arrêt : final
+  Justification : Le token est cher de 50 bp brut et reste à 40 bp net de frais à 10 bp, au-dessus du seuil. À 80 bp de frais, l'écart devient négatif (-30 bp), donc la marge dépend fortement des frais.
+  Chiffres cités : [{"nom": "net_token_cher_10", "valeur": 40.0}, {"nom": "ecart_brut_token_cher_bp", "valeur": 50.0}, {"nom": "net_token_cher_80", "valeur": -30.0}]
+  Contexte émetteur : Les détenteurs peuvent racheter leurs xStocks auprès de Backed moyennant des frais supplémentaires, et tous les investissements sont soumis aux frais décrits dans le prospectus de base de chaque xStock. (sources : kraken_xstocks_legal.txt#15, kraken_xstocks_legal.txt#14)
+  Décision humaine : valider
+  Coût : 0,00050 $ + contexte 0,00048 $ | durée 65.5 s

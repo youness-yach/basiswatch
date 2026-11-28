@@ -1,0 +1,38 @@
+BasisWatch · rapport du 2026-11-25 12:08:18
+Description : 5 snapshots, mode fixe, 0 escalade(s), 0 décision(s) humaine(s), 0 désaccord(s) agent/règles, coût 0,0025 $.
+======================================================================
+
+[AAPL] 20261125T120542Z_AAPL
+  Étiquette agent : PAS_D_ECART | règles : PAS_D_ECART | accord : oui
+  Escalade : non | origine : auto | arrêt : final
+  Justification : Les deux écarts bruts sont négatifs, donc aucun ne dépasse le seuil de 25 bp. Il n'y a donc pas d'opportunité à évaluer sur ce snapshot.
+  Chiffres cités : [{"nom": "ecart_brut_token_cher_bp", "valeur": -5.84}, {"nom": "ecart_brut_token_bon_marche_bp", "valeur": -23.96}]
+  Coût : 0,00049 $ + contexte 0,00000 $ | durée 3.2 s
+
+[NVDA] 20261125T120542Z_NVDA
+  Étiquette agent : PAS_D_ECART | règles : PAS_D_ECART | accord : oui
+  Escalade : non | origine : auto | arrêt : final
+  Justification : Les deux écarts bruts sont négatifs, donc aucun n'atteint le seuil de 25 bp et il n'y a pas d'écart exploitable. Les actions d'entreprise ne sont pas évaluables faute de collecte.
+  Chiffres cités : [{"nom": "ecart_brut_token_cher_bp", "valeur": -6.63}, {"nom": "ecart_brut_token_bon_marche_bp", "valeur": -3.41}]
+  Coût : 0,00055 $ + contexte 0,00000 $ | durée 3.6 s
+
+[TSLA] 20261125T120542Z_TSLA
+  Étiquette agent : PAS_D_ECART | règles : PAS_D_ECART | accord : oui
+  Escalade : non | origine : auto | arrêt : final
+  Justification : Le marché américain est ouvert et les données sont fraîches. Le plus grand écart brut positif, 1,34 bp, reste très en dessous du seuil de 25 bp.
+  Chiffres cités : [{"nom": "ecart_brut_token_cher_bp", "valeur": 1.34}, {"nom": "ecart_brut_token_bon_marche_bp", "valeur": -17.7}]
+  Coût : 0,00045 $ + contexte 0,00000 $ | durée 2.8 s
+
+[SPY] 20261125T120542Z_SPY
+  Étiquette agent : PAS_D_ECART | règles : PAS_D_ECART | accord : oui
+  Escalade : non | origine : auto | arrêt : final
+  Justification : Les deux écarts bruts restent sous le seuil de 25 bp, à -2,07 bp côté token cher et -20,82 bp côté token bon marché. Aucun écart positif n'atteint le seuil.
+  Chiffres cités : [{"nom": "ecart_brut_token_cher_bp", "valeur": -2.07}, {"nom": "ecart_brut_token_bon_marche_bp", "valeur": -20.82}]
+  Coût : 0,00054 $ + contexte 0,00000 $ | durée 3.4 s
+
+[MSFT] 20261125T120542Z_MSFT
+  Étiquette agent : PAS_D_ECART | règles : PAS_D_ECART | accord : oui
+  Escalade : non | origine : auto | arrêt : final
+  Justification : Les deux écarts bruts restent sous le seuil de 25 bp : le token bon marché affiche 1,04 bp et le token cher -11,1 bp, valeur négative qui n'est pas un profit. Aucun événement sur titre n'a été renvoyé, le statut de collecte étant non_collecte.
+  Chiffres cités : [{"nom": "ecart_brut_token_bon_marche_bp", "valeur": 1.04}, {"nom": "ecart_brut_token_cher_bp", "valeur": -11.1}]
+  Coût : 0,00051 $ + contexte 0,00000 $ | durée 3.3 s

@@ -1,0 +1,200 @@
+20261122T162912Z_AAPL
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2375.16 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 2.47 | brut cher : 137.44 | brut bon marché : -138.02
+  net 10 bp cher : 127.44 | net 10 bp bon marché : -148.02
+20261122T162912Z_NVDA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2375.2 | âge carnet (s) : 3 | absorbe : True
+  spread (bp) : 17.19 | brut cher : 199.86 | brut bon marché : -212.78
+  net 10 bp cher : 189.86 | net 10 bp bon marché : -222.78
+20261122T162912Z_TSLA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2375.22 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 1.67 | brut cher : 203.81 | brut bon marché : -201.38
+  net 10 bp cher : 193.81 | net 10 bp bon marché : -211.38
+20261122T162912Z_SPY
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2375.25 | âge carnet (s) : 3 | absorbe : True
+  spread (bp) : 0.43 | brut cher : 70.4 | brut bon marché : -70.33
+  net 10 bp cher : 60.4 | net 10 bp bon marché : -80.33
+20261122T162912Z_MSFT
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2375.27 | âge carnet (s) : 5 | absorbe : True
+  spread (bp) : 132.66 | brut cher : 11.5 | brut bon marché : -143.12
+  net 10 bp cher : 1.5 | net 10 bp bon marché : -153.12
+20261122T164041Z_AAPL
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 9 | absorbe : True
+  spread (bp) : 1.14 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T164041Z_NVDA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2382.08 | âge carnet (s) : 2 | absorbe : True
+  spread (bp) : 6.43 | brut cher : 206.91 | brut bon marché : -209.01
+  net 10 bp cher : 196.91 | net 10 bp bon marché : -219.01
+20261122T164041Z_TSLA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2382.11 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 2.51 | brut cher : 208.65 | brut bon marché : -206.85
+  net 10 bp cher : 198.65 | net 10 bp bon marché : -216.85
+20261122T164041Z_SPY
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2382.13 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 2.78 | brut cher : 72.19 | brut bon marché : -74.42
+  net 10 bp cher : 62.19 | net 10 bp bon marché : -84.42
+20261122T164041Z_MSFT
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2382.16 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 134.04 | brut cher : 11.5 | brut bon marché : -144.48
+  net 10 bp cher : 1.5 | net 10 bp bon marché : -154.48
+20261122T172135Z_AAPL
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 16 | absorbe : True
+  spread (bp) : 1.67 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T172135Z_NVDA
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 2 | absorbe : True
+  spread (bp) : 16.4 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T172135Z_TSLA
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 13 | absorbe : True
+  spread (bp) : 0.28 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T172135Z_SPY
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 35 | absorbe : True
+  spread (bp) : 2.69 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T172135Z_MSFT
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 147.49 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T201119Z_AAPL
+  session : weekend | marché ouvert : False | cote : absent
+  âge barre (min) : None | âge carnet (s) : 4 | absorbe : True
+  spread (bp) : 1.72 | brut cher : None | brut bon marché : None
+  net 10 bp cher : None | net 10 bp bon marché : None
+20261122T201119Z_NVDA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2592.96 | âge carnet (s) : 2 | absorbe : True
+  spread (bp) : 23.3 | brut cher : 222.29 | brut bon marché : -240.22
+  net 10 bp cher : 212.29 | net 10 bp bon marché : -250.22
+20261122T201119Z_TSLA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2593.2 | âge carnet (s) : 5 | absorbe : True
+  spread (bp) : 2.23 | brut cher : 227.45 | brut bon marché : -224.57
+  net 10 bp cher : 217.45 | net 10 bp bon marché : -234.57
+20261122T201119Z_SPY
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2593.22 | âge carnet (s) : 13 | absorbe : True
+  spread (bp) : 2.84 | brut cher : 76.57 | brut bon marché : -78.8
+  net 10 bp cher : 66.57 | net 10 bp bon marché : -88.8
+20261122T201119Z_MSFT
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2593.24 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 144.83 | brut cher : 11.5 | brut bon marché : -155.11
+  net 10 bp cher : 1.5 | net 10 bp bon marché : -165.11
+20261122T211518Z_AAPL
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2656.92 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 1.29 | brut cher : 128.45 | brut bon marché : -128.1
+  net 10 bp cher : 118.45 | net 10 bp bon marché : -138.1
+20261122T211518Z_NVDA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2656.95 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 49.34 | brut cher : 222.97 | brut bon marché : -266.25
+  net 10 bp cher : 212.97 | net 10 bp bon marché : -276.25
+20261122T211518Z_TSLA
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2656.97 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 1.35 | brut cher : 234.05 | brut bon marché : -230.01
+  net 10 bp cher : 224.05 | net 10 bp bon marché : -240.01
+20261122T211518Z_SPY
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2657.0 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 2.84 | brut cher : 75.13 | brut bon marché : -77.39
+  net 10 bp cher : 65.13 | net 10 bp bon marché : -87.39
+20261122T211518Z_MSFT
+  session : weekend | marché ouvert : False | cote : présente
+  âge barre (min) : 2657.02 | âge carnet (s) : 21 | absorbe : True
+  spread (bp) : 138.32 | brut cher : 11.5 | brut bon marché : -148.69
+  net 10 bp cher : 1.5 | net 10 bp bon marché : -158.69
+20261123T111348Z_AAPL
+  session : pre_marche | marché ouvert : True | cote : présente
+  âge barre (min) : 0.74 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 0.57 | brut cher : 6.31 | brut bon marché : -6.88
+  net 10 bp cher : -3.69 | net 10 bp bon marché : -16.88
+20261123T111348Z_NVDA
+  session : pre_marche | marché ouvert : True | cote : présente
+  âge barre (min) : 0.05 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 1.47 | brut cher : 2.21 | brut bon marché : -3.68
+  net 10 bp cher : -7.79 | net 10 bp bon marché : -13.68
+20261123T111348Z_TSLA
+  session : pre_marche | marché ouvert : True | cote : présente
+  âge barre (min) : 0.11 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 2.78 | brut cher : -1.15 | brut bon marché : -1.62
+  net 10 bp cher : -11.15 | net 10 bp bon marché : -11.62
+20261123T111348Z_SPY
+  session : pre_marche | marché ouvert : True | cote : présente
+  âge barre (min) : 0.16 | âge carnet (s) : 1 | absorbe : True
+  spread (bp) : 0.42 | brut cher : 1.97 | brut bon marché : -2.39
+  net 10 bp cher : -8.03 | net 10 bp bon marché : -12.39
+20261123T111348Z_MSFT
+  session : pre_marche | marché ouvert : True | cote : présente
+  âge barre (min) : 1.27 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 16.8 | brut cher : -19.95 | brut bon marché : 3.17
+  net 10 bp cher : -29.95 | net 10 bp bon marché : -6.83
+20261123T193513Z_AAPL
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.73 | âge carnet (s) : 4 | absorbe : True
+  spread (bp) : 0.57 | brut cher : 0.0 | brut bon marché : -0.57
+  net 10 bp cher : -10.0 | net 10 bp bon marché : -10.57
+20261123T193513Z_NVDA
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.75 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 16.62 | brut cher : -9.53 | brut bon marché : -7.09
+  net 10 bp cher : -19.53 | net 10 bp bon marché : -17.09
+20261123T193513Z_TSLA
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.78 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 0.26 | brut cher : -4.92 | brut bon marché : 4.66
+  net 10 bp cher : -14.92 | net 10 bp bon marché : -5.34
+20261123T193513Z_SPY
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.8 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 0.28 | brut cher : -3.74 | brut bon marché : 3.46
+  net 10 bp cher : -13.74 | net 10 bp bon marché : -6.54
+20261123T193513Z_MSFT
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.83 | âge carnet (s) : 3 | absorbe : True
+  spread (bp) : 42.06 | brut cher : 3.93 | brut bon marché : -45.89
+  net 10 bp cher : -6.07 | net 10 bp bon marché : -55.89
+20261124T143521Z_AAPL
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.97 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 0.57 | brut cher : -0.57 | brut bon marché : 0.0
+  net 10 bp cher : -10.57 | net 10 bp bon marché : -10.0
+20261124T143521Z_NVDA
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.99 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 50.42 | brut cher : -44.05 | brut bon marché : -6.27
+  net 10 bp cher : -54.05 | net 10 bp bon marché : -16.27
+20261124T143521Z_TSLA
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.01 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 14.32 | brut cher : -12.51 | brut bon marché : -1.8
+  net 10 bp cher : -22.51 | net 10 bp bon marché : -11.8
+20261124T143521Z_SPY
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 1.04 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 5.75 | brut cher : -2.66 | brut bon marché : -3.09
+  net 10 bp cher : -12.66 | net 10 bp bon marché : -13.09
+20261124T143521Z_MSFT
+  session : reguliere | marché ouvert : True | cote : présente
+  âge barre (min) : 0.06 | âge carnet (s) : 0 | absorbe : True
+  spread (bp) : 10.22 | brut cher : -4.07 | brut bon marché : -6.15
+  net 10 bp cher : -14.07 | net 10 bp bon marché : -16.15

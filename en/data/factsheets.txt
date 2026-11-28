@@ -1,0 +1,200 @@
+20261122T162912Z_AAPL
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2375.16 | book age (s) : 1 | absorbed : True
+  spread (bp) : 2.47 | gross rich : 137.44 | gross cheap : -138.02
+  net 10 bp rich : 127.44 | net 10 bp cheap : -148.02
+20261122T162912Z_NVDA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2375.2 | book age (s) : 3 | absorbed : True
+  spread (bp) : 17.19 | gross rich : 199.86 | gross cheap : -212.78
+  net 10 bp rich : 189.86 | net 10 bp cheap : -222.78
+20261122T162912Z_TSLA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2375.22 | book age (s) : 0 | absorbed : True
+  spread (bp) : 1.67 | gross rich : 203.81 | gross cheap : -201.38
+  net 10 bp rich : 193.81 | net 10 bp cheap : -211.38
+20261122T162912Z_SPY
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2375.25 | book age (s) : 3 | absorbed : True
+  spread (bp) : 0.43 | gross rich : 70.4 | gross cheap : -70.33
+  net 10 bp rich : 60.4 | net 10 bp cheap : -80.33
+20261122T162912Z_MSFT
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2375.27 | book age (s) : 5 | absorbed : True
+  spread (bp) : 132.66 | gross rich : 11.5 | gross cheap : -143.12
+  net 10 bp rich : 1.5 | net 10 bp cheap : -153.12
+20261122T164041Z_AAPL
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 9 | absorbed : True
+  spread (bp) : 1.14 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T164041Z_NVDA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2382.08 | book age (s) : 2 | absorbed : True
+  spread (bp) : 6.43 | gross rich : 206.91 | gross cheap : -209.01
+  net 10 bp rich : 196.91 | net 10 bp cheap : -219.01
+20261122T164041Z_TSLA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2382.11 | book age (s) : 0 | absorbed : True
+  spread (bp) : 2.51 | gross rich : 208.65 | gross cheap : -206.85
+  net 10 bp rich : 198.65 | net 10 bp cheap : -216.85
+20261122T164041Z_SPY
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2382.13 | book age (s) : 0 | absorbed : True
+  spread (bp) : 2.78 | gross rich : 72.19 | gross cheap : -74.42
+  net 10 bp rich : 62.19 | net 10 bp cheap : -84.42
+20261122T164041Z_MSFT
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2382.16 | book age (s) : 0 | absorbed : True
+  spread (bp) : 134.04 | gross rich : 11.5 | gross cheap : -144.48
+  net 10 bp rich : 1.5 | net 10 bp cheap : -154.48
+20261122T172135Z_AAPL
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 16 | absorbed : True
+  spread (bp) : 1.67 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T172135Z_NVDA
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 2 | absorbed : True
+  spread (bp) : 16.4 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T172135Z_TSLA
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 13 | absorbed : True
+  spread (bp) : 0.28 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T172135Z_SPY
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 35 | absorbed : True
+  spread (bp) : 2.69 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T172135Z_MSFT
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 0 | absorbed : True
+  spread (bp) : 147.49 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T201119Z_AAPL
+  session : weekend | market open : False | quote : absent
+  bar age (min) : None | book age (s) : 4 | absorbed : True
+  spread (bp) : 1.72 | gross rich : None | gross cheap : None
+  net 10 bp rich : None | net 10 bp cheap : None
+20261122T201119Z_NVDA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2592.96 | book age (s) : 2 | absorbed : True
+  spread (bp) : 23.3 | gross rich : 222.29 | gross cheap : -240.22
+  net 10 bp rich : 212.29 | net 10 bp cheap : -250.22
+20261122T201119Z_TSLA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2593.2 | book age (s) : 5 | absorbed : True
+  spread (bp) : 2.23 | gross rich : 227.45 | gross cheap : -224.57
+  net 10 bp rich : 217.45 | net 10 bp cheap : -234.57
+20261122T201119Z_SPY
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2593.22 | book age (s) : 13 | absorbed : True
+  spread (bp) : 2.84 | gross rich : 76.57 | gross cheap : -78.8
+  net 10 bp rich : 66.57 | net 10 bp cheap : -88.8
+20261122T201119Z_MSFT
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2593.24 | book age (s) : 1 | absorbed : True
+  spread (bp) : 144.83 | gross rich : 11.5 | gross cheap : -155.11
+  net 10 bp rich : 1.5 | net 10 bp cheap : -165.11
+20261122T211518Z_AAPL
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2656.92 | book age (s) : 1 | absorbed : True
+  spread (bp) : 1.29 | gross rich : 128.45 | gross cheap : -128.1
+  net 10 bp rich : 118.45 | net 10 bp cheap : -138.1
+20261122T211518Z_NVDA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2656.95 | book age (s) : 1 | absorbed : True
+  spread (bp) : 49.34 | gross rich : 222.97 | gross cheap : -266.25
+  net 10 bp rich : 212.97 | net 10 bp cheap : -276.25
+20261122T211518Z_TSLA
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2656.97 | book age (s) : 0 | absorbed : True
+  spread (bp) : 1.35 | gross rich : 234.05 | gross cheap : -230.01
+  net 10 bp rich : 224.05 | net 10 bp cheap : -240.01
+20261122T211518Z_SPY
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2657.0 | book age (s) : 1 | absorbed : True
+  spread (bp) : 2.84 | gross rich : 75.13 | gross cheap : -77.39
+  net 10 bp rich : 65.13 | net 10 bp cheap : -87.39
+20261122T211518Z_MSFT
+  session : weekend | market open : False | quote : present
+  bar age (min) : 2657.02 | book age (s) : 21 | absorbed : True
+  spread (bp) : 138.32 | gross rich : 11.5 | gross cheap : -148.69
+  net 10 bp rich : 1.5 | net 10 bp cheap : -158.69
+20261123T111348Z_AAPL
+  session : pre_market | market open : True | quote : present
+  bar age (min) : 0.74 | book age (s) : 1 | absorbed : True
+  spread (bp) : 0.57 | gross rich : 6.31 | gross cheap : -6.88
+  net 10 bp rich : -3.69 | net 10 bp cheap : -16.88
+20261123T111348Z_NVDA
+  session : pre_market | market open : True | quote : present
+  bar age (min) : 0.05 | book age (s) : 1 | absorbed : True
+  spread (bp) : 1.47 | gross rich : 2.21 | gross cheap : -3.68
+  net 10 bp rich : -7.79 | net 10 bp cheap : -13.68
+20261123T111348Z_TSLA
+  session : pre_market | market open : True | quote : present
+  bar age (min) : 0.11 | book age (s) : 0 | absorbed : True
+  spread (bp) : 2.78 | gross rich : -1.15 | gross cheap : -1.62
+  net 10 bp rich : -11.15 | net 10 bp cheap : -11.62
+20261123T111348Z_SPY
+  session : pre_market | market open : True | quote : present
+  bar age (min) : 0.16 | book age (s) : 1 | absorbed : True
+  spread (bp) : 0.42 | gross rich : 1.97 | gross cheap : -2.39
+  net 10 bp rich : -8.03 | net 10 bp cheap : -12.39
+20261123T111348Z_MSFT
+  session : pre_market | market open : True | quote : present
+  bar age (min) : 1.27 | book age (s) : 0 | absorbed : True
+  spread (bp) : 16.8 | gross rich : -19.95 | gross cheap : 3.17
+  net 10 bp rich : -29.95 | net 10 bp cheap : -6.83
+20261123T193513Z_AAPL
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.73 | book age (s) : 4 | absorbed : True
+  spread (bp) : 0.57 | gross rich : 0.0 | gross cheap : -0.57
+  net 10 bp rich : -10.0 | net 10 bp cheap : -10.57
+20261123T193513Z_NVDA
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.75 | book age (s) : 0 | absorbed : True
+  spread (bp) : 16.62 | gross rich : -9.53 | gross cheap : -7.09
+  net 10 bp rich : -19.53 | net 10 bp cheap : -17.09
+20261123T193513Z_TSLA
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.78 | book age (s) : 0 | absorbed : True
+  spread (bp) : 0.26 | gross rich : -4.92 | gross cheap : 4.66
+  net 10 bp rich : -14.92 | net 10 bp cheap : -5.34
+20261123T193513Z_SPY
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.8 | book age (s) : 0 | absorbed : True
+  spread (bp) : 0.28 | gross rich : -3.74 | gross cheap : 3.46
+  net 10 bp rich : -13.74 | net 10 bp cheap : -6.54
+20261123T193513Z_MSFT
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.83 | book age (s) : 3 | absorbed : True
+  spread (bp) : 42.06 | gross rich : 3.93 | gross cheap : -45.89
+  net 10 bp rich : -6.07 | net 10 bp cheap : -55.89
+20261124T143521Z_AAPL
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.97 | book age (s) : 0 | absorbed : True
+  spread (bp) : 0.57 | gross rich : -0.57 | gross cheap : 0.0
+  net 10 bp rich : -10.57 | net 10 bp cheap : -10.0
+20261124T143521Z_NVDA
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.99 | book age (s) : 0 | absorbed : True
+  spread (bp) : 50.42 | gross rich : -44.05 | gross cheap : -6.27
+  net 10 bp rich : -54.05 | net 10 bp cheap : -16.27
+20261124T143521Z_TSLA
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.01 | book age (s) : 0 | absorbed : True
+  spread (bp) : 14.32 | gross rich : -12.51 | gross cheap : -1.8
+  net 10 bp rich : -22.51 | net 10 bp cheap : -11.8
+20261124T143521Z_SPY
+  session : regular | market open : True | quote : present
+  bar age (min) : 1.04 | book age (s) : 0 | absorbed : True
+  spread (bp) : 5.75 | gross rich : -2.66 | gross cheap : -3.09
+  net 10 bp rich : -12.66 | net 10 bp cheap : -13.09
+20261124T143521Z_MSFT
+  session : regular | market open : True | quote : present
+  bar age (min) : 0.06 | book age (s) : 0 | absorbed : True
+  spread (bp) : 10.22 | gross rich : -4.07 | gross cheap : -6.15
+  net 10 bp rich : -14.07 | net 10 bp cheap : -16.15

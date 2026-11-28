@@ -1,0 +1,38 @@
+BasisWatch · report from 2026-11-25 12:08:18
+Description: 5 snapshots, mode fixed, 0 escalation(s), 0 human decision(s), 0 agent/rules disagreement(s), cost 0.0025 $.
+======================================================================
+
+[AAPL] 20261125T120542Z_AAPL
+  Agent label: NO_GAP | rules: NO_GAP | agreement: yes
+  Escalate: no | origin: auto | stop: final
+  Justification: Les deux écarts bruts sont négatifs, donc aucun ne dépasse le seuil de 25 bp. Il n'y a donc pas d'opportunité à évaluer sur ce snapshot.
+  Cited figures: [{"name": "gross_gap_token_rich_bp", "value": -5.84}, {"name": "gross_gap_token_cheap_bp", "value": -23.96}]
+  Cost: 0.00049 $ + context 0.00000 $ | duration 3.2 s
+
+[NVDA] 20261125T120542Z_NVDA
+  Agent label: NO_GAP | rules: NO_GAP | agreement: yes
+  Escalate: no | origin: auto | stop: final
+  Justification: Les deux écarts bruts sont négatifs, donc aucun n'atteint le seuil de 25 bp et il n'y a pas d'écart exploitable. Les actions d'entreprise ne sont pas évaluables faute de collecte.
+  Cited figures: [{"name": "gross_gap_token_rich_bp", "value": -6.63}, {"name": "gross_gap_token_cheap_bp", "value": -3.41}]
+  Cost: 0.00055 $ + context 0.00000 $ | duration 3.6 s
+
+[TSLA] 20261125T120542Z_TSLA
+  Agent label: NO_GAP | rules: NO_GAP | agreement: yes
+  Escalate: no | origin: auto | stop: final
+  Justification: Le marché américain est ouvert et les données sont fraîches. Le plus grand écart brut positif, 1,34 bp, reste très en dessous du seuil de 25 bp.
+  Cited figures: [{"name": "gross_gap_token_rich_bp", "value": 1.34}, {"name": "gross_gap_token_cheap_bp", "value": -17.7}]
+  Cost: 0.00045 $ + context 0.00000 $ | duration 2.8 s
+
+[SPY] 20261125T120542Z_SPY
+  Agent label: NO_GAP | rules: NO_GAP | agreement: yes
+  Escalate: no | origin: auto | stop: final
+  Justification: Les deux écarts bruts restent sous le seuil de 25 bp, à -2,07 bp côté token cher et -20,82 bp côté token bon marché. Aucun écart positif n'atteint le seuil.
+  Cited figures: [{"name": "gross_gap_token_rich_bp", "value": -2.07}, {"name": "gross_gap_token_cheap_bp", "value": -20.82}]
+  Cost: 0.00054 $ + context 0.00000 $ | duration 3.4 s
+
+[MSFT] 20261125T120542Z_MSFT
+  Agent label: NO_GAP | rules: NO_GAP | agreement: yes
+  Escalate: no | origin: auto | stop: final
+  Justification: Les deux écarts bruts restent sous le seuil de 25 bp : le token bon marché affiche 1,04 bp et le token cher -11,1 bp, valeur négative qui n'est pas un profit. Aucun événement sur titre n'a été renvoyé, le statut de collecte étant non_collecte.
+  Cited figures: [{"name": "gross_gap_token_cheap_bp", "value": 1.04}, {"name": "gross_gap_token_rich_bp", "value": -11.1}]
+  Cost: 0.00051 $ + context 0.00000 $ | duration 3.3 s

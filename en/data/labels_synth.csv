@@ -1,0 +1,11 @@
+snapshot_id,label,note
+SYNTH-01_AAPL,STALE_DATA,synthetic: underlying bar aged by 10 min (base 20261124T143521Z_AAPL)
+SYNTH-02_TSLA,STALE_DATA,synthetic: book aged by 300 s (base 20261124T143521Z_TSLA)
+SYNTH-03_SPY,LIQUIDITY,synthetic: book drained (0.4 x Q on each side) (base 20261124T143521Z_SPY)
+SYNTH-04_AAPL,LIQUIDITY,synthetic: book drained (0.4 x Q on each side) (base 20261124T143521Z_AAPL)
+SYNTH-05_AAPL,FEES,synthetic: token rich gross gap forced to +30 bp (net 10 bp = 20) (base 20261124T143521Z_AAPL)
+SYNTH-06_SPY,FEES,synthetic: token rich gross gap forced to +30 bp (net 10 bp = 20) (base 20261124T143521Z_SPY)
+SYNTH-07_MSFT,FEES,synthetic: token rich gross gap forced to +30 bp (net 10 bp = 20) (base 20261124T143521Z_MSFT)
+SYNTH-08_TSLA,CANDIDATE,synthetic: token rich gross gap forced to +50 bp (net 10 bp = 40) (base 20261124T143521Z_TSLA)
+SYNTH-09_SPY,CANDIDATE,synthetic: token rich gross gap forced to +50 bp (net 10 bp = 40) (base 20261124T143521Z_SPY)
+SYNTH-10_NVDA,CANDIDATE,synthetic: token rich gross gap forced to +50 bp (net 10 bp = 40) (base 20261124T143521Z_NVDA)

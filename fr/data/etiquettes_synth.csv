@@ -1,0 +1,11 @@
+snapshot_id,etiquette,note
+SYNTH-01_AAPL,DONNEE_PERIMEE,synthétique : barre sous-jacent vieillie de 10 min (base 20261124T143521Z_AAPL)
+SYNTH-02_TSLA,DONNEE_PERIMEE,synthétique : carnet vieilli de 300 s (base 20261124T143521Z_TSLA)
+SYNTH-03_SPY,LIQUIDITE,"synthétique : carnet asséché (0,4 x Q de chaque côté) (base 20261124T143521Z_SPY)"
+SYNTH-04_AAPL,LIQUIDITE,"synthétique : carnet asséché (0,4 x Q de chaque côté) (base 20261124T143521Z_AAPL)"
+SYNTH-05_AAPL,FRAIS,synthétique : écart brut token cher forcé à +30 bp (net 10 bp = 20) (base 20261124T143521Z_AAPL)
+SYNTH-06_SPY,FRAIS,synthétique : écart brut token cher forcé à +30 bp (net 10 bp = 20) (base 20261124T143521Z_SPY)
+SYNTH-07_MSFT,FRAIS,synthétique : écart brut token cher forcé à +30 bp (net 10 bp = 20) (base 20261124T143521Z_MSFT)
+SYNTH-08_TSLA,CANDIDAT,synthétique : écart brut token cher forcé à +50 bp (net 10 bp = 40) (base 20261124T143521Z_TSLA)
+SYNTH-09_SPY,CANDIDAT,synthétique : écart brut token cher forcé à +50 bp (net 10 bp = 40) (base 20261124T143521Z_SPY)
+SYNTH-10_NVDA,CANDIDAT,synthétique : écart brut token cher forcé à +50 bp (net 10 bp = 40) (base 20261124T143521Z_NVDA)
